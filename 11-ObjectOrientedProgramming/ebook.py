@@ -1,31 +1,31 @@
 # ebook.py
-class EBook:
-    def __init__(self, title, author, pages):
-        self.title = title
-        self.author = author
-        self.pages = pages
-        self.current_page = 1
-        self.is_open = False
+class EBook:  # definiuje klase, czyli wzorzec obiektu
+    def __init__(self, title, author, pages):  # definiuje konstruktor uruchamiany przy tworzeniu obiektu
+        self.title = title  # ustawia lub korzysta z atrybutu obiektu
+        self.author = author  # ustawia lub korzysta z atrybutu obiektu
+        self.pages = pages  # ustawia lub korzysta z atrybutu obiektu
+        self.current_page = 1  # ustawia lub korzysta z atrybutu obiektu
+        self.is_open = False  # ustawia lub korzysta z atrybutu obiektu
 
-    def open(self):
-        self.is_open = True
+    def open(self):  # definiuje metode nalezaca do klasy
+        self.is_open = True  # ustawia lub korzysta z atrybutu obiektu
 
-    def close(self):
-        self.is_open = False
+    def close(self):  # definiuje metode nalezaca do klasy
+        self.is_open = False  # ustawia lub korzysta z atrybutu obiektu
 
-    def next_page(self):
-        if self.is_open:
-            if self.current_page < self.pages:
-                self.current_page += 1
-        else:
-            print('Book is closed.')
+    def next_page(self):  # definiuje metode nalezaca do klasy
+        if self.is_open:  # sprawdza warunek
+            if self.current_page < self.pages:  # sprawdza warunek
+                self.current_page += 1  # ustawia lub korzysta z atrybutu obiektu
+        else:  # wykonuje blok, gdy warunki nie zostaly spelnione
+            print('Book is closed.')  # wyswietla tekst lub wartosci w konsoli
 
-    def previous_page(self):
-        if self.is_open:
-            if self.current_page > 1:
-                self.current_page -= 1
-        else:
-            print('Book is closed.')
+    def previous_page(self):  # definiuje metode nalezaca do klasy
+        if self.is_open:  # sprawdza warunek
+            if self.current_page > 1:  # sprawdza warunek
+                self.current_page -= 1  # ustawia lub korzysta z atrybutu obiektu
+        else:  # wykonuje blok, gdy warunki nie zostaly spelnione
+            print('Book is closed.')  # wyswietla tekst lub wartosci w konsoli
 
-    def show_status(self):
-        print(f'{self.title} by {self.author}, page {self.current_page}/{self.pages}')
+    def show_status(self):  # definiuje metode nalezaca do klasy
+        print(f'{self.title} by {self.author}, page {self.current_page}/{self.pages}')  # wyswietla tekst lub wartosci w konsoli

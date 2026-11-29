@@ -1,39 +1,39 @@
 # statistics_class.py
-class Statistics:
-    def __init__(self):
-        self.numbers = []
+class Statistics:  # definiuje klase, czyli wzorzec obiektu
+    def __init__(self):  # definiuje konstruktor uruchamiany przy tworzeniu obiektu
+        self.numbers = []  # ustawia lub korzysta z atrybutu obiektu
 
-    def add_number(self, number):
-        self.numbers.append(number)
+    def add_number(self, number):  # definiuje metode nalezaca do klasy
+        self.numbers.append(number)  # ustawia lub korzysta z atrybutu obiektu
 
-    def show_numbers(self):
-        print('Numbers:', ' '.join(str(n) for n in self.numbers))
+    def show_numbers(self):  # definiuje metode nalezaca do klasy
+        print('Numbers:', ' '.join(str(n) for n in self.numbers))  # wyswietla tekst lub wartosci w konsoli
 
-    def maximum(self):
-        return max(self.numbers)
+    def maximum(self):  # definiuje metode nalezaca do klasy
+        return max(self.numbers)  # zwraca wynik z metody
 
-    def minimum(self):
-        return min(self.numbers)
+    def minimum(self):  # definiuje metode nalezaca do klasy
+        return min(self.numbers)  # zwraca wynik z metody
 
-    def mean(self):
-        return sum(self.numbers) / len(self.numbers)
+    def mean(self):  # definiuje metode nalezaca do klasy
+        return sum(self.numbers) / len(self.numbers)  # zwraca wynik z metody
 
-    def median(self):
-        sorted_nums = sorted(self.numbers)
-        n = len(sorted_nums)
-        if n % 2 == 1:
-            return sum(self.numbers) / len(self.numbers)
+    def median(self):  # definiuje metode nalezaca do klasy
+        sorted_nums = sorted(self.numbers)  # przechowuje posortowana liste
+        n = len(sorted_nums)  # ustawia zmienna pomocnicza lub aktualizuje jej wartosc
+        if n % 2 == 1:  # sprawdza warunek
+            return sum(self.numbers) / len(self.numbers)  # zwraca wynik z metody
 
-    def median(self):
-        sorted_nums = sorted(self.numbers)
-        n = len(sorted_nums)
-        if n % 2 == 1:
-            return sorted_nums[n // 2]
-        else:
-            return (sorted_nums[n // 2 - 1] + sorted_nums[n // 2]) / 2
+    def median(self):  # definiuje metode nalezaca do klasy
+        sorted_nums = sorted(self.numbers)  # przechowuje posortowana liste
+        n = len(sorted_nums)  # ustawia zmienna pomocnicza lub aktualizuje jej wartosc
+        if n % 2 == 1:  # sprawdza warunek
+            return sorted_nums[n // 2]  # zwraca wynik z metody
+        else:  # wykonuje blok, gdy warunki nie zostaly spelnione
+            return (sorted_nums[n // 2 - 1] + sorted_nums[n // 2]) / 2  # zwraca wynik z metody
 
-    def show_statistics(self):
-        print('Maximum:', self.maximum())
-        print('Minimum:', self.minimum())
-        print('Mean:', self.mean())
-        print('Median:', self.median())
+    def show_statistics(self):  # definiuje metode nalezaca do klasy
+        print('Maximum:', self.maximum())  # wyswietla tekst lub wartosci w konsoli
+        print('Minimum:', self.minimum())  # wyswietla tekst lub wartosci w konsoli
+        print('Mean:', self.mean())  # wyswietla tekst lub wartosci w konsoli
+        print('Median:', self.median())  # wyswietla tekst lub wartosci w konsoli
